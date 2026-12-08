@@ -68,7 +68,7 @@ Taxa de letalidade (%) = (acidentes com vítimas fatais do grupo ÷ total de aci
 
 # Análises
 
-## Pergunta 1: fins de semana são mais letais?
+## Pergunta 1: Em 2026, os acidentes que ocorrem aos finais de semana (sábado e domingo) possuem uma letalidade (em relação a quantidade de ocorrências) proporcionalmente maior do que os acidentes registrados na rotina de tráfego pesado dos dias úteis (segunda a sexta)?
 
 ![Cartões de indicadores: total de acidentes, acidentes com mortes e taxa de letalidade](images/01-pergunta1-cartoes-indicadores.png)
 
