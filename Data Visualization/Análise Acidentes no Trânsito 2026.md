@@ -90,7 +90,7 @@ Já os acidentes em plena noite passam de 31% para 42% do total, embora o pleno 
 
 **Justificativa da visualização:** O gráfico de colunas isola o peso percentual das cinco infrações comportamentais críticas, enquanto a barra empilhada compara a distribuição relativa entre *Pleno dia* e *Plena noite*. Juntos, esses formatos tornam imediata a leitura de como comportamento e luminosidade mudam.
 
-**Notas metodológicas**
+### Notas metodológicas
 
 - Fase do dia: na metodologia da PRF, ela não é definida pelo relógio, e sim pela condição real de luminosidade atestada pelo policial no boletim. Por isso há acidentes no mesmo horário (por exemplo, às 17h) com classificações diferentes.
 
@@ -98,7 +98,7 @@ Já os acidentes em plena noite passam de 31% para 42% do total, embora o pleno 
 
 - Os gráficos de causas de maior risco e fase do dia têm como denominador o total de acidentes de cada grupo (dias úteis ou fins de semana), contemplando todas as ocorrências registradas no período — com ou sem vítimas fatais.
 
-**Resultados encontrados**
+### Resultados encontrados
 
 Embora os finais de semana registrem um volume menor de acidentes, eles apresentam uma taxa de letalidade superior. Isso indica que as colisões ocorridas aos sábados e domingos são, na proporção, mais severas e fatais do que as da rotina dos dias úteis.
 
@@ -153,7 +153,7 @@ Aos sábados, a taxa de acidentes fatais foi de 7,9% sob clima normal, contra 6%
 
 **Justificativa da visualização:** as barras agrupadas por dia verificam se a comparação se repete no sábado e no domingo, com as mesmas cores e escala.
 
-**Resultados encontrados**
+### Resultados encontrados
 
 A análise demonstrou que, nos finais de semana, os acidentes registrados sob clima normal apresentaram maior taxa de resultados fatais do que aqueles ocorridos sob clima adverso.
 
