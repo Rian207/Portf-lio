@@ -78,7 +78,7 @@ Entre janeiro e setembro de 2026, as rodovias federais registraram 54.895 aciden
 
 ![Gráficos de barras com a quantidade de acidentes e a taxa de letalidade em dias úteis e fins de semana](images/02-pergunta1-quantidade-e-taxa-de-letalidade.png)
 
-Ao segmentar esse volume por perfil de dia, observa-se uma inversão clara entre frequência e gravidade: enquanto os dias úteis apresentam maior volume de ocorrências, a taxa de letalidade salta de 6% para 8% aos sábados e domingos.
+Ao segmentar esse volume por perfil de dia, observa-se uma inversão clara entre frequência e gravidade: enquanto os dias úteis apresentam maior volume de ocorrências, a taxa de letalidade salta de aproximadamente 7% para 8% aos sábados e domingos.
 
 **Justificativa da visualização:** Colocar barras verticais lado a lado — uma com o volume absoluto e outra com a taxa proporcional — evidencia visualmente a inversão entre Dias úteis e Fim de semana, com cores distintas ajudando a destacar o grupo de maior severidade.
 
